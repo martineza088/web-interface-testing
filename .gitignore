@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local environments
+.env
+.env.*
+.venv/
+venv/
+
+# Logs
+*.log
+web_bridge_stdout.log
+web_bridge_stderr.log
+
+# OS/editor files
+.DS_Store
+.vscode/
